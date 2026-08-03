@@ -1,0 +1,11 @@
+releases/
+*.exe
+*.exe.new
+*.pdb
+license.db
+__pycache__/
+*.pyc
+.env
+node_modules/
+build/
+dist/
